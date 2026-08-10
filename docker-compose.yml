@@ -1,0 +1,10 @@
+﻿services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      LEADINGEST_MOCK: "true"
+      LEADINGEST_CONFIG: /app/config.example.yaml
+    volumes:
+      - ./exports:/app/exports

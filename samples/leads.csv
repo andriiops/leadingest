@@ -1,0 +1,6 @@
+﻿name,email,phone,source
+Alice Johnson,alice@Example.COM,+1 (555) 123-4567,website
+Bob Smith,bob@example.com,555-987-6543,referral
+Alice J.,alice@example.com,5551234567,ads
+Carol Lee,carol@example.com,,csv
+Dup Phone,other@example.com,555-987-6543,website

@@ -1,0 +1,22 @@
+﻿mock: true
+dedup:
+  by_email: true
+  by_phone: true
+scoring:
+  base: 10
+  has_email: 20
+  has_phone: 15
+  has_name: 10
+  source_bonus:
+    website: 25
+    referral: 30
+    ads: 10
+    csv: 5
+    webhook: 5
+    default: 0
+export:
+  sheets_path: exports/leads_mock.csv
+  telegram_log: exports/telegram_mock.log
+api:
+  host: 0.0.0.0
+  port: 8000
